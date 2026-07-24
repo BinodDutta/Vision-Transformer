@@ -1,0 +1,28 @@
+# PyTorch Model Weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Datasets and Media
+/data/
+/datasets/
+*.csv
+*.zip
+*.tar.gz
+*.tar
+*.npy
+*.npz
+*.jpg
+*.jpeg
+*.png
+
+# Python & Jupyter Cache (Keeps repo clean)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.env
